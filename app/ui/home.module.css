@@ -1,0 +1,7 @@
+.shape {
+  height: 0;
+  width: 0;
+  border-bottom: 30px solid black; /* Membuat alas hitam */
+  border-left: 20px solid transparent; /* Sisi kiri transparan */
+  border-right: 20px solid transparent; /* Sisi kanan transparan */
+}
